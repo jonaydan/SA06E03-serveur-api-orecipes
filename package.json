@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "json-server db.json --static ./static",
+    "db:reset": "node reset-db.js"
+  },
+  "dependencies": {
+    "json-server": "^1.0.0-beta.3"
+  },
+  "type": "module"
+}
