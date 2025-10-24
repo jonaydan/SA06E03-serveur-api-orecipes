@@ -1,52 +1,10 @@
 {
   "recipes": [
     {
-      "id": "1",
-      "title": "Spaghetti Carbonara",
-      "image": "http://localhost:3000/spaghetti-carbonara.webp",
-      "description": "- Cuire les spaghettis al dente.\n- Faire revenir les lardons et ajouter la crème.\n- Mélanger le tout avec du parmesan et servir."
-    },
-    {
       "id": "2",
       "title": "Poulet Tikka Masala",
       "image": "http://localhost:3000/poulet-tikka-masala.webp",
       "description": "- Mariner le poulet dans le yaourt et les épices.\n- Cuire le poulet et préparer la sauce tomate épicée.\n- Mélanger le tout et servir avec du riz."
-    },
-    {
-      "id": "3",
-      "title": "Salade César",
-      "image": "http://localhost:3000/salade-cesar.webp",
-      "description": "- Mélanger la laitue, le poulet et les croûtons.\n- Ajouter le parmesan et la sauce César.\n- Servir frais."
-    },
-    {
-      "id": "4",
-      "title": "Ratatouille",
-      "image": "http://localhost:3000/ratatouille.webp",
-      "description": "- Couper les légumes en dés.\n- Faire revenir dans l'huile d'olive.\n- Laisser mijoter jusqu'à tendreté."
-    },
-    {
-      "id": "5",
-      "title": "Sushi Maki",
-      "image": "http://localhost:3000/sushi-maki.webp",
-      "description": "- Cuire le riz à sushi.\n- Rouler le riz et le poisson dans les feuilles de nori.\n- Couper en tranches et servir avec du soja."
-    },
-    {
-      "id": "6",
-      "title": "Tarte Tatin",
-      "image": "http://localhost:3000/tarte-tatin.webp",
-      "description": "- Caraméliser les pommes.\n- Couvrir avec la pâte et enfourner.\n- Retourner la tarte avant de servir."
-    },
-    {
-      "id": "7",
-      "title": "Soupe à l'oignon",
-      "image": "http://localhost:3000/soupe-a-l-oignon.webp",
-      "description": "- Faire revenir les oignons.\n- Ajouter le bouillon et laisser mijoter.\n- Servir avec des croûtons gratinés."
-    },
-    {
-      "id": "8",
-      "title": "Couscous Royal",
-      "image": "http://localhost:3000/couscous-royal.webp",
-      "description": "- Cuire la semoule de couscous.\n- Préparer les légumes et la viande.\n- Servir avec le bouillon épicé."
     },
     {
       "id": "9",
